@@ -1,0 +1,11 @@
+# Enable menu-style completion
+set colored-stats on
+set completion-ignore-case on
+set show-all-if-ambiguous on
+set menu-complete-display-prefix on
+
+TAB: menu-complete
+"\e[Z": menu-complete-backward
+
+"\e[B": history-search-forward
+"\e[A": history-search-backward

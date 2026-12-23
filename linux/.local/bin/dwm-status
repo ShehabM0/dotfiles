@@ -1,0 +1,16 @@
+#!/bin/sh
+
+# Workspace 1: tmux
+alacritty --class Alacritty,tmux -e tmux new-session -A -s  &
+
+# Workspace 2: Firefox
+firefox &
+
+# Workspace 9: btop
+alacritty --class Alacritty,btop -e btop &
+
+# Status bar clock
+while true; do
+    xsetroot -name "$(date '+%A, %d %B, %I:%M %p')"
+    sleep 1
+done
