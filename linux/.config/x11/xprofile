@@ -1,5 +1,5 @@
 #!/bin/sh
 
 xrandr -s 1920x1080
-feh --bg-scale $HOME/Pictures/wallpapers/ascii.jpg
+feh --bg-scale $HOME/Pictures/wallpapers/draft-4k.jpeg
 

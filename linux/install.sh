@@ -26,7 +26,7 @@ PACKAGES=(
     ffmpeg mpv
     xclip xsel
     gdb clang clangd openjdk-25-jdk python3
-    firefox-esr evince
+    firefox-esr evince inkscape
 )
 
 sudo apt-get update

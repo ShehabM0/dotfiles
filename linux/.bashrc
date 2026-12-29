@@ -94,8 +94,10 @@ alias poweroff='systemctl poweroff'
 
 alias ...='cd ../..'
 alias ..='cd ..'
+alias oc='opencode'
 alias xo='xdg-open'
 alias bat='batcat'
+alias cl='clear'
 alias n='nvim'
 
 # git aliases
@@ -129,5 +131,13 @@ if ! shopt -oq posix; then
   fi
 fi
 
+
+# java
+export JAVA_HOME=/usr/lib/jvm/java-25-openjdk-amd64
+export PATH=$JAVA_HOME/bin:$PATH
+
 # opencode
 export PATH=/home/shehab/.opencode/bin:$PATH
+
+# starhsip
+eval "$(starship init bash)"
